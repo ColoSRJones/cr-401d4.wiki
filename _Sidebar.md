@@ -1,1 +1,1 @@
-Sidebar huh?  pretty cool feature for wiki page! 
+Sidebar huh?  pretty cool feature for wiki page! Now i see you on sidebar! 
