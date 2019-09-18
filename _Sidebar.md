@@ -1,0 +1,1 @@
+Sidebar huh?  pretty cool feature for wiki page! 
