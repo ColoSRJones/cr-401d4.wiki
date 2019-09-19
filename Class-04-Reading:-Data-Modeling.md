@@ -23,3 +23,15 @@ The specific means by which a data model interacts with a persisentce layer (fil
 
 # **Normalization and Validation**
 Sanity checking data to ensure that it conforms to the modeling rules, integrity checks, etc prior to doing any operations with it.
+
+# **Some Benefits of Data Modeling for Organizations are:**
+
+* Higher quality software development.
+* Reduced costs.
+* Faster time to market.
+* Clear understanding of scope, vocabulary, and other development elements.
+* Better application and database performance.
+* High quality documentation.
+* Fewer errors in software.
+* Fewer data errors across organizational systems.
+* Better risk management.
