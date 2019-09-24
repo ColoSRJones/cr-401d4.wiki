@@ -13,7 +13,7 @@ Middleware functions can perform the following tasks:
 -End the request-response cycle.
 -Call the next middleware function in the stack.
 
-## [express middleware](https://www.tutorialspoint.com/expressjs/expressjs_middleware.htm) 
+## [express middleware](https://www.tutorialspoint.com/expressjs/expressjs_middleware.html) 
 
 Middleware functions are functions that have access to the request object (req), the response object (res), and the next middleware function in the application’s request-response cycle. These functions are used to modify req and res objects for tasks like parsing request bodies, adding response headers, etc.
 
