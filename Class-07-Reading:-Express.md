@@ -27,8 +27,46 @@ Routing refers to how an application’s endpoints (URIs) respond to client requ
 
 ## [supertest](https://github.com/visionmedia/supertest)
 
+HTTP assertions made easy via [superagent](http://github.com/visionmedia/superagent).
+
+## About
+
+The motivation with this module is to provide a high-level abstraction for testing
+HTTP, while still allowing you to drop down to the [lower-level API](https://visionmedia.github.io/superagent/) provided by superagent.
+
+## Getting Started
+
+Install SuperTest as an npm module and save it to your package.json file as a development dependency:
+
+```bash
+npm install supertest --save-dev
+```
+
+  Once installed it can now be referenced by simply calling ```require('supertest');```
+
 
 ## [Express Middleware List](https://expressjs.com/en/resources/middleware.html)
 
+Assuming you’ve already installed Node.js, create a directory to hold your application, and make that your working directory.
+
+$ mkdir myapp
+$ cd myapp
+Use the npm init command to create a package.json file for your application. For more information on how package.json works, see Specifics of npm’s package.json handling.
+
+$ npm init
+This command prompts you for a number of things, such as the name and version of your application. For now, you can simply hit RETURN to accept the defaults for most of them, with the following exception:
+
+entry point: (index.js)
+Enter app.js, or whatever you want the name of the main file to be. If you want it to be index.js, hit RETURN to accept the suggested default file name.
+
+Now install Express in the myapp directory and save it in the dependencies list. For example:
+
+$ npm install express --save
+To install Express temporarily and not add it to the dependencies list:
+
+$ npm install express --no-save
+
 
 ## [HTTP Status Code](https://www.restapitutorial.com/httpstatuscodes.html)
+
+200 OK - 404 Not Found
