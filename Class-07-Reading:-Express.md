@@ -6,7 +6,7 @@ Express is a routing and middleware web framework that has minimal functionality
 
 Middleware functions are functions that have access to the request object (req), the response object (res), and the next middleware function in the application’s request-response cycle. The next middleware function is commonly denoted by a variable named next.
 
-Middleware functions can perform the following tasks:
+## Middleware functions can perform the following tasks:
 
 -Execute any code.
 -Make changes to the request and the response objects.
@@ -20,8 +20,6 @@ Middleware functions are functions that have access to the request object (req),
 ## [Video about express middleware](https://www.youtube.com/watch?v=msw1D8oSw5M)
 
 If you’ve used Express, you’ve already written middleware - probably without even knowing it!  In this talk, Robert Damphousse, lead Javascript Developer at Stormpath, will cover the details of what Express Middleware is, how Routers work, and how you can write your own Middleware that can be shared across applications or projects. 
-
-## Routing
 
 ## [Routing](https://expressjs.com/en/guide/routing.html)
 
