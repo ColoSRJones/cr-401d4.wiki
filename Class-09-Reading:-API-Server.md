@@ -17,7 +17,7 @@ The parameters of the callback function are:
 
 Middleware (also called pre and post hooks) are functions which are passed control during execution of asynchronous functions. Middleware is specified on the schema level and is useful for writing plugins.
 
-# mongoose subdocs](https://mongoosejs.com/docs/subdocs.html)
+# [mongoose subdocs](https://mongoosejs.com/docs/subdocs.html)
 
 Subdocuments are documents embedded in other documents. In Mongoose, this means you can nest schemas in other schemas. Mongoose has two distinct notions of subdocuments: arrays of subdocuments and single nested subdocuments.
 
