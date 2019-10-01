@@ -8,7 +8,7 @@
 | Block 1                            | Block 2                     | Block 3                     | Block 4                     |
 |------------------------------------|-----------------------------|-----------------------------|-----------------------------|
 | [01: JS Fundamentals](https://github.com/ColoSRJones/cr-401d4/wiki/Class-01-Reading:-Node-Ecosystem)     | [06: HTTP & REST](./class-06/README.md)  | [11: Authentication](./class-11/README.md) | [ 16: Events](./class-16/README.md) |
-| [02: Classes/Inheritance](./class-02/README.md) | [07: Express](./class-07/README.md) | [12: OAuth](./class-12/README.md) | [17: TCP Protocol](./class-17/README.md) |
+| [02: Classes/Inheritance](https://github.com/ColoSRJones/cr-401d4/wiki/Class-02-Reading:-Classes,-Inheritance,-Functional-Programming) | [07: Express](./class-07/README.md) | [12: OAuth](./class-12/README.md) | [17: TCP Protocol](./class-17/README.md) |
 | [03: Async](./class-03/README.md)               | [08: REST & Data Modeling](https://github.com/ColoSRJones/cr-401d4/wiki/Class-08-Reading:-Express-Routing-&-Connected-API) | [13: Bearer Auth](./class-13/README.md) | [18: Socket.io](./class-18/README.md) |
 | [04: Data Modeling](./class-04/README.md)       | [09: API Server](https://github.com/ColoSRJones/cr-401d4/wiki/Class-09-Reading:-API-Server) | [14: RBAC / ACL](./class-14/README.md) | [19: Socket.io](./class-19/README.md) |
 | [05: Mongo and NOSQL](class-05/README.md)        | [10: GraphQL](class-10/README.md) | [15: API Server](class-15/README.md) | [20: Q Deploy](class-20/README.md) |
