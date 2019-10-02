@@ -5,7 +5,7 @@
 # 401 Advanced Javascript
 
 ## Course At a Glance
-| Block 1 - Week1                          | Block 2 - Week2                    | Block 3  - Week3                   | Block 4 - Week4                  |
+| Week 1                         | Week 2                    | Week 3                  | Week 4                |
 |------------------------------------|-----------------------------|-----------------------------|-----------------------------|
 | [01: JS Fundamentals](https://github.com/ColoSRJones/cr-401d4/wiki/Class-01-Reading:-Node-Ecosystem)     | [06: HTTP & REST](https://github.com/ColoSRJones/cr-401d4/wiki/Class-06-Reading:--HTTP-and-REST)  | [11: Authentication](https://github.com/ColoSRJones/cr-401d4/wiki/Class-11-Reading:-Authentication) | [ 16: Events](./class-16/README.md) |
 | [02: Classes/Inheritance](https://github.com/ColoSRJones/cr-401d4/wiki/Class-02-Reading:-Classes,-Inheritance,-Functional-Programming) | [07: Express](https://github.com/ColoSRJones/cr-401d4/wiki/Class-07-Reading:-Express) | [12: OAuth](https://github.com/ColoSRJones/cr-401d4/wiki/Class-12-Reading:-OAuth) | [17: TCP Protocol](./class-17/README.md) |
