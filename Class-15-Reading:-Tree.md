@@ -5,7 +5,9 @@
 There are two different types of trees that this tutorial will review:
 
 **Binary Trees**
+
 **Binary Search Trees**
+
 We will review some common terminology that is shared amongst all of the trees and then dive into specifics of the different types.
 
 Common Terminology
@@ -21,7 +23,9 @@ Common Terminology
 There are two categories of traversals when it comes to trees.
 
 **Depth First**
+
 **Breadth First**
+
 Depth First
 Depth first is a traversal that traverses the depth (height) of the tree.
 
