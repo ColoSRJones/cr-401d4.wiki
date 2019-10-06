@@ -1,10 +1,13 @@
-# Welcome to the Cedar Rapids = DeltaV Code School 401
+# Welcome to the Cedar Rapids 
 
-## 10 weeks and last day November 22 2019. 
+## DeltaV Code School
+
+## 10 weeks - September 16 - November 22, 2019
 
 # 401 Advanced Javascript
 
 ## Course At a Glance
+
 | Week 1                         | Week 2                    | Week 3                  | Week 4                |
 |------------------------------------|-----------------------------|-----------------------------|-----------------------------|
 | [01: JS Fundamentals](https://github.com/ColoSRJones/cr-401d4/wiki/Class-01-Reading:-Node-Ecosystem)     | [06: HTTP & REST](https://github.com/ColoSRJones/cr-401d4/wiki/Class-06-Reading:--HTTP-and-REST)  | [11: Authentication](https://github.com/ColoSRJones/cr-401d4/wiki/Class-11-Reading:-Authentication) | [ 16: Events](./class-16/README.md) |
