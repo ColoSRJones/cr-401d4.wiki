@@ -1,10 +1,11 @@
-# Welcome to the Cedar Rapids 
+# Welcome to DeltaV Code School - JavaScript Bootcamp
 
-## DeltaV Code School
+## Location: Cedar Rapids, Iowa
 
 ## 10 weeks - September 16 - November 22, 2019
 
 # 401 Advanced Javascript
+Languages: JavaScript, HTML, Node.js, Express.js CSS, SASS, SCSS, React, JQuery, PostgreSQL, NoSQL, MongoDB, 
 
 ## Course At a Glance
 
