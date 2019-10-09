@@ -11,7 +11,7 @@ WebSocket is distinct from HTTP. Both protocols are located at layer 7 in the OS
 Socket.IO enables real-time bidirectional event-based communication. It works on every platform, browser or device, focusing equally on reliability and speed. Socket.IO is built on top of the WebSockets API (Client side) and Node.js. It is one of the most depended upon library on npm (Node Package Manager).
 
 
-## [Socket.io vs Web Sockets)](https://www.educba.com/websocket-vs-socket-io/)
+## [Socket.io vs Web Sockets](https://www.educba.com/websocket-vs-socket-io/)
 
 ## [Getting Started](https://socket.io/docs/)
 
