@@ -23,5 +23,5 @@ socket.io-emitter
 
 
 
-## [Socket.io Emit Cheatsheet)](https://socket.io/docs/emit-cheatsheet/)
+## [Socket.io Emit Cheatsheet](https://socket.io/docs/emit-cheatsheet/)
 
