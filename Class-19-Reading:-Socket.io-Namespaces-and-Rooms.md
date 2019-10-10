@@ -1,0 +1,1 @@
+Readings: Socket.io Namespaces and Rooms
