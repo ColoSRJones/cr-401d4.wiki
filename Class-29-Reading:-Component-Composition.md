@@ -2,7 +2,7 @@
 
 ## [react basics recap](https://www.freecodecamp.org/news/these-are-the-concepts-you-should-know-in-react-js-after-you-learn-the-basics-ee1d2f4b8030/)
 
-![image] (https://cdn-media-1.freecodecamp.org/images/1*U13Mlxz_ktcajaeJCyYkwg.png)
+![images] (https://cdn-media-1.freecodecamp.org/images/1*U13Mlxz_ktcajaeJCyYkwg.png)
 
 ## [props.children](https://codeburst.io/a-quick-intro-to-reacts-props-children-cb3d2fce4891)
 
