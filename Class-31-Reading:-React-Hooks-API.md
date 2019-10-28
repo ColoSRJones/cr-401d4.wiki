@@ -4,7 +4,7 @@
 
 One of the built-in hooks React provide is useState. We can use it to provide local state to function-based components. Basically, React brought the state object and the setState function to components without the need to create a class extending React.Component. 
 
-## [effects hook(https://reactjs.org/docs/hooks-effect.html)
+## [effects hook](https://reactjs.org/docs/hooks-effect.html)
 
 These cases are very common and include animations, form handling, connecting to external data sources, and many other things we want to do from our components. When we try to solve these use cases with components alone, we usually end up with:
 Huge components that are hard to refactor and test.
