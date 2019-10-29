@@ -7,25 +7,25 @@ In the beginning, our stated goal was to remove the duplicated logic from the Fr
 
 Now that we’ve extracted this logic to a useFriendStatus hook, we can just use it:
 
-   ...
-    function FriendStatus(props) {
-   const isOnline = useFriendStatus(props.friend.id);
+ `  ...`
+    `function FriendStatus(props) {`
+   `const isOnline = useFriendStatus(props.friend.id);`
 
-   if (isOnline === null) {
-    return 'Loading...';
-   }
-   return isOnline ? 'Online' : 'Offline';
-   }
-   function FriendListItem(props) {
-   const isOnline = useFriendStatus(props.friend.id);
+   `if (isOnline === null) {`
+    `return 'Loading...';`
+   `}`
+   `return isOnline ? 'Online' : 'Offline';`
+   `}`
+   `function FriendListItem(props) {`
+   `const isOnline = useFriendStatus(props.friend.id);`
 
-   return (
-    <li style={{ color: isOnline ? 'green' : 'black' }}>
-      {props.friend.name}
-    </li>
-    );
-   }
-   ...
+   `return (`
+    `<li style={{ color: isOnline ? 'green' : 'black' }}>`
+``      {props.friend.name}``
+    ``</li>``
+    ``);``
+   ``}``
+   ``...``
 
 Is this code equivalent to the original examples? Yes, it works in exactly the same way. If you look closely, you’ll notice we didn’t make any changes to the behavior. All we did was to extract some common code between two functions into a separate function. Custom Hooks are a convention that naturally follows from the design of Hooks, rather than a React feature.
 
