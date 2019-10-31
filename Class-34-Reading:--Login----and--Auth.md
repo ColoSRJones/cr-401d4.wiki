@@ -18,8 +18,8 @@ What if an end-user's job changes? You may need to manually assign their role to
 
 
 
-* [react-cookies component] (https://www.npmjs.com/package/react-cookies)
+## * [react-cookies component] (https://www.npmjs.com/package/react-cookies)
 
 
-* [react-cookie library] (https://www.npmjs.com/package/react-cookie)
+## * [react-cookie library] (https://www.npmjs.com/package/react-cookie)
 
