@@ -1,6 +1,6 @@
 # React <Login /> and <Auth />
 
-## [what is rbac?] (https://digitalguardian.com/blog/what-role-based-access-control-rbac-examples-benefits-and-more)
+##[what is rbac?](https://digitalguardian.com/blog/what-role-based-access-control-rbac-examples-benefits-and-more)
 
 ##DEFINITION OF ROLE-BASED ACCESS CONTROL (RBAC)
 
@@ -10,7 +10,7 @@ Employees are only allowed to access the information necessary to effectively pe
 
 As a result, lower-level employees usually do not have access to sensitive data if they do not need it to fulfill their responsibilities. This is especially helpful if you have many employees and use third-parties and contractors that make it difficult to closely monitor network access. Using RBAC will help in securing your company’s sensitive data and important applications.
 
-## EXAMPLES OF ROLE-BASED ACCESS CONTROL
+##EXAMPLES OF ROLE-BASED ACCESS CONTROL
 
 Through RBAC, you can control what end-users can do at both broad and granular levels. You can designate whether the user is an administrator, a specialist user, or an end-user, and align roles and access permissions with your employees’ positions in the organization. Permissions are allocated only with enough access as needed for employees to do their jobs.
 
