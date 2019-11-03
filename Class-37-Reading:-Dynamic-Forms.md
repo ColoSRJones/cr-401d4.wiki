@@ -2,6 +2,12 @@
 
 ## [building forms in react](https://www.codementor.io/blizzerand/building-forms-using-react-everything-you-need-to-know-iz3eyoq4y)
 
+Redux is a predictable state container for JavaScript apps. Perfect for form with json react. 
+
+It helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test. On top of that, it provides a great developer experience, such as live code editing combined with a time traveling debugger.
+
+You can use Redux together with React, or with any other view library. It is tiny (2kB, including dependencies), but has a large ecosystem of addons available.
+
 ## [Luke W modern form design](https://channel9.msdn.com/Events/MIX/MIX10/EX03)
 
 ## [form design](https://www.youtube.com/watch?v=hPS7LUW7SlA)
