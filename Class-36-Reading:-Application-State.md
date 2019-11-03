@@ -2,6 +2,8 @@
 
 ## [worlds easiest guide to redux](https://www.freecodecamp.org/news/understanding-redux-the-worlds-easiest-guide-to-beginning-redux-c695f45546f6/)
 
+I don't find it useful because it force to us to pay to see their guide. It will be nice to see sample. It's funny that website is FREE code camp! It should be FREE to see their guide. 
+
 ## [testing with redux and enzyme](https://medium.com/netscape/testing-a-react-redux-app-using-jest-and-enzyme-b349324803a9)
 
 ## [testing reducers](https://medium.com/@netxm/testing-redux-reducers-with-jest-6653abbfe3e1)
