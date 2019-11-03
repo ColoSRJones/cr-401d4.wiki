@@ -12,19 +12,18 @@ Basic Usage Guide
 Step 1 of 4: Form reducer
 The store should know how to handle actions coming from the form components. To enable this, we need to pass the formReducer to your store. It serves for all of your form components, so you only have to pass it once.
 
-...
-import { createStore, combineReducers } from 'redux'
-import { reducer as formReducer } from 'redux-form'
+`import { createStore, combineReducers } from 'redux'`
+`import { reducer as formReducer } from 'redux-form'`
 
-const rootReducer = combineReducers({
-  // ...your other reducers here
-  // you have to pass formReducer under 'form' key,
-  // for custom keys look up the docs for 'getFormState'
-  form: formReducer
-})
+`const rootReducer = combineReducers({`
+  `// ...your other reducers here`
+  `// you have to pass formReducer under 'form' key,`
+  `// for custom keys look up the docs for 'getFormState'`
+  `form: formReducer`
+`})`
 
-const store = createStore(rootReducer)
-...
+`const store = createStore(rootReducer)`
+
 Now your store knows how to handle actions coming from the form components.
 
 ## [json-schema-form](https://github.com/rjsf-team/react-jsonschema-form)
