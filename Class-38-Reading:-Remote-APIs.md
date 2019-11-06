@@ -18,3 +18,11 @@ The reducers may handle this action by merging the new data into the state they 
 An action informing the reducers that the request failed.
 
 The reducers may handle this action by resetting isFetching. Additionally, some reducers may want to store the error message so the UI can display it.
+
+## [Redux Thunk](https://alligator.io/redux/redux-thunk/)
+
+## [React Suspense ](https://blog.logrocket.com/async-rendering-in-react-with-suspense-5d0eaac886c8/)
+
+## [YouTube Suspense](https://www.youtube.com/watch?v=6g3g0Q_XVb4)
+
+## [Github Redux Thunk](https://github.com/reduxjs/redux-thunk)
